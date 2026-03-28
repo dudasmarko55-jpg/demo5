@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" type="image/x-icon" href="/Demo5/fotok/logo.webp">
+    <meta charset="UTF-8">
+    <meta name="description" content="Ez csak egy Demó Weboldal">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kapcsolatfelvétel</title>
+    <style>
+        body{
+            margin:0px;
+        }
+        .flexbox{
+            display:flex;
+            justify-content: center;
+            align-items: center;
+            background-color: rgb(37, 116, 56);
+            height:50px;
+            color: antiquewhite;
+        }
+        .logo{
+            width:50px;
+            border-radius:25px;
+        }
+        .right{
+            margin-left:20px;
+            font-size:25px;
+        }
+        .div{
+            margin-left:25%;
+            margin-top:20px;
+            display:flex;
+            align-items: center;
+        }
+        .left{
+            display: inline-block;
+        }
+        .left2{
+            display: inline-block;
+            width:183px;
+        }
+        .right2{
+            display: inline-block;
+            font-size:50px;
+            margin-left:10px;
+        }
+        .img{
+            width:100%;
+            border-radius:10px;
+        }
+        .img2{
+            width:30%;
+        }
+        @media(max-width: 440px){
+            .div{margin-left:10%;}
+            .img{width:40%;}
+            .left2{width:140px;}
+            .right2{font-size:20px;}
+        }
+        @media(max-width: 780px){
+            .flexbox{height:80px;}
+            .div{margin-left:15%;}
+            .right{font-size:32px;}
+            .logo{width:80px;}
+        }
+        @media(min-width:1400px){
+            .flexbox{height:82px;}
+            .div{margin-left:30%;}
+            .right2{font-size:55px;}
+            .right{font-size:34px;}
+            .logo{width:80px;}
+        }
+        @media(min-width: 2500px){
+            .right{font-size:62px;}
+            .right2{font-size:75px;}
+            .div{margin-left:40%;}
+
+        }
+    </style>
+</head>
+<body>
+    <div class="flexbox">
+        <div><img class="logo" src="fotok/logo.webp"></div>
+        <div class="right">Legjobb keverő</div>
+    </div>
+
+    <div class="div">
+        <div class="left"><img class="img" src="fotok/facebook.jpg"></div>
+        <div class="right2">Mixtt</div>
+    </div>
+
+    <div class="div">
+        <div class="left2"><img class="img" src="fotok/instgram.jpg"></div>
+        <div class="right2">Mixt</div>
+    </div>
+
+    <div class="div">
+        <div class="left2"><img class="img" src="fotok/phone.jpg"></div>
+        <div class="right2">+36 135921 569</div>
+    </div>
+
+    <div class="div">
+        <div class="left2"><img class="img" src="fotok/email.jpg"></div>
+        <div class="right2">MixT21@gmail.com</div>
+    </div>
+</body>
+</html>

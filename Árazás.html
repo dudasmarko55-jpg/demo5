@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="icon" type="image/x-icon" href="/Demo5/fotok/logo.webp">
+    <meta charset="UTF-8">
+    <meta name="description" content="Ez csak egy Demó Weboldal">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Árazás</title>
+    <style>
+        body{
+            margin:0px;
+        }
+        .flexbox{
+            display:flex;
+            justify-content: center;
+            align-items: center;
+            background-color: rgb(184, 184, 175);
+            height:50px;
+        }
+        .logo{
+            width:50px;
+            border-radius:25px;
+        }
+        .right{
+            margin-left:20px;
+            font-size:25px;
+        }
+        .kep{
+            position: relative;
+            width:90%;
+            height:800px;
+            border-radius:10px;
+            margin-left:5%;
+            margin-top:20px;
+        }
+        .img-text{
+            position:absolute;
+            background-color:rgb(184, 184, 175);
+            border-radius:14px;
+            opacity:0.8;
+            width:400px;
+            top:200px;
+            right:28%
+        }
+        .top{
+            display: flex;
+            justify-content: center;
+            font-size:24px;
+            border-bottom:1px solid black;
+            margin-left:5px;
+            margin-right:5px;
+        }
+        .bottom{
+            height:300px;
+            font-size:22px;
+        }
+        .p{
+            opacity: 1;
+            margin-top:10px;
+            margin-bottom:5px;
+            margin-left:5px;
+        }
+        .border{
+            width:94%;
+            border:2px solid black;
+            margin:5px 3%;
+        }
+        .ar{
+            display:inline-block;
+            background-color:rgb(184, 184, 175);
+            border-radius:5px;
+            width:32%;
+            margin-left:5px;
+        }
+        .ar2{
+            margin-top:10px;
+            display:inline-block;
+            background-color:rgb(184, 184, 175);
+            border-radius:5px;
+            width:32%;
+            margin-left:5px;
+        }
+        .top2{
+            height:30px;
+            border-bottom:1px solid black;
+            font-size:26px;
+        }
+        .bottom2{
+            height:50px;
+            font-size:24px;
+        }
+        .margin{
+            margin-top:-20px;
+            margin-left:10px;
+            font-size:24px;
+        }
+        @media(min-width:370px){
+            .kep{height:400px;}
+            .img-text{width:280px;top:80px;right:13%;}
+            .bottom{height:170px;font-size:15px;}
+            .ar{width:31%;}
+            .ar2{width:31%;}
+            .top2{font-size:16px;}
+            .bottom2{font-size:15px;}
+        }
+        @media(min-width:400px){
+            .kep{height:450px;}
+            .img-text{width:300px;top:100px;right:15%;}
+            .bottom{height:200px;font-size:18px;}
+            .ar{width:31%;}
+            .ar2{width:31%;}
+            .top2{font-size:19px;}
+            .bottom2{font-size:18px;}
+        }
+        @media(min-width:730px){
+            .kep{height:800px;}
+            .img-text{width:450px;right:21%;}
+            .top{font-size:25px;}
+            .bottom{font-size:24px;height:300px;}
+        }
+        @media(min-width:1000px){
+            .kep{height:900px;}
+            .img-text{right:28%;}
+            .top{font-size:27px;}
+            .bottom{font-size:26px;}
+            .top2{font-size:27px;}
+            .bottom2{font-size:26px;}
+        }
+        @media(min-width:1400px){
+            .kep{height:1200px;}
+            .img-text{width:700px;}
+            .top{font-size:35px;}
+            .bottom{font-size:34px;height:350px;}
+        }
+        @media(min-width:2500px){
+            .kep{height:1600px;}
+            .img-text{width:900px;}
+            .top{font-size:48px;}
+            .bottom{height:500px;font-size:46px;}
+            .top2{font-size:44px;height:60px;}
+            .bottom2{font-size:40px;height:100px;}
+            .margin{font-size:40px;}
+        }
+    </style>
+</head>
+<body>
+    <div class="flexbox">
+        <div><img class="logo" src="fotok/logo.webp"></div>
+        <div class="right">Legjobb keverő</div>
+    </div>
+
+    <img class="kep" src="fotok/arazas-1.jpg">
+    <div class="img-text">
+        <div class="top"><p class="p">Árazás</p></div>
+        <div class="bottom"><p class="p">
+           Ezek a túrmixok csúcskategóriás,mínőségi ítalok.
+           Csak mínőségi összetevőkből készűl!
+           
+           Akár legyenszó:
+           <ul>
+            <li>Epres Turmixról</li>
+            <li>Almás Turmixról</li>
+            <li>Pítés Turmixról</li>
+            <li>Vagy Banánós Turmixról</li>
+           </ul>
+        </p>
+        </div>
+    </div>
+
+    <div class="border"></div>
+
+    <div class="ar">
+        <div class="top2">Epres Turmix</div>
+        <div class="bottom2">⭐⭐⭐⭐⭐</div>
+        <div><span class="margin">3600Ft</span></div>
+    </div>
+    <div class="ar">
+        <div class="top2">Banános Turmix</div>
+        <div class="bottom2">⭐⭐⭐⭐</div>
+        <div class="bottom3"><span class="margin">3800Ft</span></div>
+    </div>
+    <div class="ar">
+        <div class="top2">Áfonyás Turmix</div>
+        <div class="bottom2">⭐⭐⭐⭐⭐</div>
+        <div><span class="margin">4000Ft</span></div>
+    </div>
+
+    <div class="ar2">
+        <div class="top2">Arany Turmix csomag</div>
+        <div class="bottom2">⭐⭐⭐⭐</div>
+        <div><span class="margin">36 500Ft</span></div>
+    </div>
+    <div class="ar2">
+        <div class="top2">Ezüst Turmix csomag</div>
+        <div class="bottom2">⭐⭐⭐⭐⭐</div>
+        <div><span class="margin">22 320Ft</span></div>
+    </div>
+    <div class="ar2">
+        <div class="top2">Almás Turmix</div>
+        <div class="bottom2">⭐⭐⭐⭐⭐</div>
+        <div><span class="margin">4000Ft</span></div>
+    </div>
+
+    <div class="ar2">
+        <div class="top2">Pítés Turmix</div>
+        <div class="bottom2">⭐⭐⭐⭐⭐</div>
+        <div><span class="margin">5000Ft</span></div>
+    </div>
+    <div class="ar2">
+        <div class="top2">Dinnyés Turmix</div>
+        <div class="bottom2">⭐⭐⭐⭐⭐</div>
+        <div><span class="margin">4500Ft</span></div>
+    </div>
+    <div class="ar2">
+        <div class="top2">Barackos Turmix</div>
+        <div class="bottom2">⭐⭐⭐⭐</div>
+        <div><span class="margin">4300Ft</span></div>
+    </div>
+
+    <div class="ar2">
+        <div class="top2">Leves Turmix</div>
+        <div class="bottom2">⭐⭐⭐</div>
+        <div><span class="margin">4800Ft</span></div>
+    </div>
+    <div class="ar2">
+        <div class="top2">Csokis Turmix</div>
+        <div class="bottom2">⭐⭐⭐⭐⭐</div>
+        <div><span class="margin">4100Ft</span></div>
+    </div>
+    <div class="ar2">
+        <div class="top2">Málnás Turmix</div>
+        <div class="bottom2">⭐⭐⭐⭐⭐</div>
+        <div><span class="margin">4270Ft</span></div>
+    </div>
+</body>
+</html>

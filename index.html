@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mixt Keverő</title>
+    <link rel="icon" type="image/x-icon" href="/Demo5/fotok/logo.webp">
+    <meta name="description" 
+    content="Mixt Keverő üzem (csak egy Demo oldal.)">
+    <meta name="google-site-verification" 
+    content="XBZIQcNdJZm4_fkl1eBOepD0pDYTeLLeh7vBvk3yk2c" />
+<style>
+body{
+    margin:0px;
+}
+.flexbox{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    height:55px;
+    background-color:rgb(153, 24, 50);
+    border-bottom:2px solid grey;
+}
+.left{
+    font-size:22px;
+    color:antiquewhite;
+    margin-left:5px;
+}
+.middle{
+    position:relative;
+    margin-left:-50px;
+}
+.middle p {
+    position:absolute;
+    top:8px;
+    left:140%;
+    white-space:nowrap;
+}
+.right{
+    margin-right:10px;
+}
+.logo{
+    width:50px;
+    border-radius:25px;
+}
+#text{
+    display: inline-block;
+    margin:0px;
+    font-size:22px;
+    color:antiquewhite;
+}
+#button{
+    margin-right:10px;
+}
+#button:hover{
+    opacity:0.92;
+}
+    nav ul { list-style: none; margin: 0; padding: 0; display: flex; }
+    nav li { position: relative; }
+    .submenu {
+        display: none;
+        position: absolute;
+        top: 100%; left: -170%;
+        background: #fff;
+        font-size:18px;
+        border: 1px solid #ccc;
+        box-shadow: 0 0.5em 1em rgba(0,0,0,0.1);
+        z-index: 1000; /* a menü legyen minden felett */
+    }
+    .submenu li a {
+        display: block;
+        padding: 0.5em 1em;
+        color: #333;
+        text-decoration: none;
+    }
+    .submenu li a:hover {
+        background: #f0f0f0;
+    }
+    nav a:focus-visible,
+    nav button:focus-visible {
+    outline: 3px solid rgb(153, 24, 50);
+    outline-offset: 2px;
+    }
+
+    @media (max-width: 768px) {
+    nav ul { flex-direction: column; }
+    nav li { width: 100%; }
+    }
+    @media(min-width:1400px){
+        .submenu{font-size:30px;left: -345%;}
+    }
+    @media(min-width:2500px){
+        .submenu{font-size:45px;left: -565%;}
+    }
+    .menű-img{
+        width:45px;
+        border-radius:10px;
+    }
+.container{
+    display:flex;
+    gap:20px;
+}
+.main{
+    border:2px solid grey;
+    height:250px;
+    width:500px;
+    border-radius:12px;
+    margin-left:10px;
+    margin-top:20px;
+}
+.main2{
+    background-image: url(fotok/shop.jpg);
+    object-fit: cover;
+    border:2px solid grey;
+    height:300px;
+    width:450px;
+    border-radius:12px;
+    margin-top:20px;
+}
+.main3{
+    background-image: url(fotok/turmix.jpg);
+    object-fit: cover;
+    border:2px solid grey;
+    height:300px;
+    width:450px;
+    border-radius:12px;
+    margin-top:20px;
+    margin-left:5px;
+}
+.top{
+    border-bottom:1px solid grey;
+    background-color:rgb(153, 24, 50);
+    border-radius:10px;
+    font-size:25px;
+    color:antiquewhite;
+}
+.top2{
+    display:block;
+    height:40px;
+    border-bottom:2px solid antiquewhite;
+}
+.bottom{
+    font-size:24px;
+    margin-top:3px;
+}
+.bottom2{
+    background-color:rgb(153, 24, 50);
+    font-size:25px;
+    color:antiquewhite;
+}
+#p{
+    margin-top:4px;
+}
+.list{
+    height:200px;
+}
+.center{
+    background-color:rgb(153, 24, 50);
+    margin-top:20px;
+    border-radius: 2px;
+    font-size:25px;
+    color:antiquewhite;
+}
+.grid{
+    grid-template-columns:1fr 1fr 1fr;
+}
+.grid div {
+    display: inline-block;
+}
+.grid-img{
+    width:33%;
+    height:300px;
+    border-radius: 4px;
+}
+.footer{
+    background-color:rgb(153, 24, 50);
+    color:antiquewhite;
+    border:2px solid grey;
+    font-size:20px;
+    margin-top:40px;
+    border-radius:10px;
+}
+@media(max-width: 450px){
+    .left{font-size:20px;}
+    .middle{margin-left:-80px;}
+    #text{font-size:20px;}
+    .top{font-size:22px;}
+    .bottom{font-size:20px;}
+    .bottom2{font-size:20px;}
+    .grid-img{height:150px;width:32%;margin-left:2px;}
+}
+@media(min-width: 740px){
+    .grid-img{width:32.9%;}
+}
+@media(min-width: 1400px){
+.main{
+    width:750px;
+    height:330px;
+}
+.main2{
+    width:600px;
+    height:380px;
+}
+.main3{
+    width:600px;
+    height:380px;
+}
+.top{
+    font-size:32px;
+}
+.bottom{
+    font-size:30px;
+}
+.center{
+    font-size:34px;
+}
+.bottom2{
+    font-size:30px;
+}
+.footer{
+    font-size:30px;
+}
+}
+@media(min-width: 2500px){
+.flexbox{
+    height:80px;
+}
+.left{
+    font-size:48px;
+}
+.logo{
+    height:70px;
+    width:78px;
+}
+#text{
+    font-size:48px;
+}
+.icon{
+    width:75px;
+}
+.main{
+    width:1300px;
+    height:400px;
+}
+.main2{
+    width:1200px;
+}
+.main3{
+    width:1200px;
+}
+.top{
+    font-size:48px;
+}
+.bottom{
+    font-size:52px;
+}
+.list{
+    font-size:40px;
+    margin-left:20px;
+    margin-top:0px;
+}
+.center{
+    font-size:50px;
+}
+.top2{
+    height:70px;
+}
+.bottom2{
+    font-size:48px;
+}
+.grid-img{
+    height:550px;
+    margin-left:6px;
+}
+.footer{
+    font-size:48px;
+}
+}
+</style>
+
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+  const dropdown = document.querySelector('.dropdown');
+  const button = dropdown.querySelector('button');
+  const menu = dropdown.querySelector('.submenu');
+
+  // 1. Kattintás a gombra: nyitás/zárás toggle
+  button.addEventListener('click', (e) => {
+    e.stopPropagation(); // a kattintás ne buborékoljon tovább
+    const expanded = (button.getAttribute('aria-expanded') === 'true');
+    button.setAttribute('aria-expanded', String(!expanded));
+    menu.style.display = expanded ? 'none' : 'block';
+  });
+
+  // 2. Klikk bármely helyre az oldalon: ha nem a dropdownon belül, zárjuk
+  document.addEventListener('click', (e) => {
+    // Node.contains visszaadja, ha egy elem benne van egy másikban【33†L201-L210】.
+    if (!dropdown.contains(e.target)) {
+      button.setAttribute('aria-expanded', 'false');
+      menu.style.display = 'none';
+    }
+  });
+
+  // 3. ESC lenyomása: zárjuk a menüt
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' || e.key === 'Esc') {
+      button.setAttribute('aria-expanded', 'false');
+      menu.style.display = 'none';
+      button.blur();
+    }
+  });
+});
+</script>
+</head>
+<body>
+    <div class="flexbox">
+        <div class="left">Mixt</div>
+        <div class="middle">
+            <img class="logo" src="fotok/logo.webp">
+            <p id="text">Legjobb keverő</p>
+        </div>
+    <div class="right">
+        <nav aria-label="Főmenü">
+            <ul>
+                <li class="dropdown">
+                <button aria-haspopup="true" aria-expanded="false" aria-controls="submenu1">
+                    <img class="menű-img" src="fotok/icon1.jpg">
+                </button>
+                <ul class="submenu" id="submenu1">
+                    <li><a href="Árazás.html" target="_blank">Árazás</a></li>
+                    <li><a href="kapcs.html" target="_blank">Kapcsolatfelvétel</a></li>
+                    <li><a href="poziciok.html" target="_blank">Pozíciók</a></li>
+                </ul>
+                </li>
+            </ul>
+        </nav>
+        </div>
+    </div>
+    <div class="container">
+        <div class="main">
+            <div class="top">Rolunk</div>
+            <div class="bottom">
+                A mi kis boltunk a 90-es
+                években indult és azota csodálatosak vagyunk.</br>
+                Nálunk nagyon kulturált a hely.és még végig is
+                nézheted a turmixod elkészülését!
+            </div>
+        </div>
+        <div class="main2"></div>
+    </div>
+    
+    <div class="container">
+        <div class="main3"></div>
+        <div class="main">
+            <div class="top">Top 7 Turmix</div>
+            <div class="bottom">
+                <ol class="list">
+                    <li>Epres Turmix</li>
+                    <li>Banános Turmix</li>
+                    <li>Lime-Bogyos Turmix</li>
+                    <li>Diós Turmix</li>
+                    <li>Csokis Turmix</li>
+                    <li>Kenyeres Turmix</li>
+                    <li>Limeos Turmix</li>
+                </ol>
+            </div>
+        </div>
+    </div>
+
+    <div class="center">
+        <div class="top2">Történelem</div>
+        <div class="bottom2">
+            <p id="p">
+            A céget 1989-ben hozták létre, E csodaszép környezetében.
+            Az első 5 évben kitaláltunk 15 vadiúj receptet mint a  híres
+            Banánsós Turmix.</br>
+            Ahogy egyre többen fedezték fel termékeinket, gyorsan növekedni
+            kezdtünk. Ma már büszkék vagyunk arra, hogy egyre több ember
+            választ minket, ha friss energiára, gyors étkezésre vagy egy
+            kis egészséges kényeztetésre vágyik.
+            </p>
+        </div>
+    </div>
+    <div class="grid">
+        <img class="grid-img" src="fotok/tu1.jpg">
+        <img class="grid-img" src="fotok/tu2.jpg">
+        <img class="grid-img" src="fotok/tu3.jpg">
+    </div>
+    <div class="grid">
+        <img class="grid-img" src="fotok/tu4.jpg">
+        <img class="grid-img" src="fotok/tu6.jpg">
+        <img class="grid-img" src="fotok/tu5.jpg">
+    </div>
+
+    <div class="footer">
+    © Mixt</br>
+
+    Telefonszám:        +36 135921 569</br>
+
+    Instagram / Facebook:       MixT/Mixtt</br>
+
+    Minden jog fenntartva!!
+    </div>
+</body>
+</html>
