@@ -33,6 +33,26 @@
         .link{
             color:black
         }
+        .container{
+            display: flex;
+            align-items: center;
+        }
+        .left{
+            font-size:40px;
+        }
+        .right{
+            margin-left:10%;
+        }
+        @media(max-width:500px){
+            .map{width:100px;height:150px;}
+            .left{font-size:27px;}
+        }
+        @media(max-width:980px){
+            .map{width:400px;height:450px;}
+        }
+        @media(min-width:1400px){
+            .map{width:900px;height:650px;}
+        }
     </style>
 </head>
 <body>
@@ -41,10 +61,29 @@
         <div class="right">Legjobb keverő</div>
     </div>
 
-    <a class="link" href="https://www.google.com/maps/@47.3982955,19.050252,21z?entry=ttu&g_ep=EgoyMDI2MDMyNC4wIKXMDSoASAFQAw%3D%3D" target="_blank"><p class="text">Lámpás utca</p></a>
-    <a class="link" href="https://www.google.com/maps/@47.4000895,19.0513987,21z?entry=ttu&g_ep=EgoyMDI2MDMyNC4wIKXMDSoASAFQAw%3D%3D" target="_blank"><p class="text">2.Rákoczy Ferenc út</p></a>
-    <a class="link" href="https://www.google.com/maps/@47.4162148,19.0660812,21z?entry=ttu&g_ep=EgoyMDI2MDMyNC4wIKXMDSoASAFQAw%3D%3D" target="_blank"><p class="text">Simon Boliver utca</p></a>
-    <a class="link" href="https://www.google.com/maps/@47.4071893,19.1226705,21z?entry=ttu&g_ep=EgoyMDI2MDMyNC4wIKXMDSoASAFQAw%3D%3D" targe="_blank"><p class="text">Vekerle Sándor utca</p></a>
-    <a class="link" href="https://www.google.com/maps/@47.5060616,19.0493013,21z?entry=ttu&g_ep=EgoyMDI2MDMyNC4wIKXMDSoASAFQAw%3D%3D" target="_blank"><p class="text">Báthory utca</p></a>
+    <div class="container">
+        <div class="left">Bajcsy-Zsilinszky út</div>
+        <div class="right"><iframe class="map" src="https://maps.google.com/maps?q=47.42460951528221, 19.07489835143466&t=&z=20&ie=UTF8&iwloc=&output=embed"></iframe></div>
+    </div>
+
+    <div class="container">
+        <div class="left">Batthyány utca</div>
+        <div class="right"><iframe class="map" src="https://maps.google.com/maps?q=47.506842123201665, 19.03566505712769&t=&z=20&ie=UTF8&iwloc=&output=embed"></iframe></div>
+    </div>
+
+    <div class="container">
+        <div class="left">Hajós alfréd út</div>
+        <div class="right"><iframe class="map" src="https://maps.google.com/maps?q=47.53366705055092, 19.05016430787277&t=&z=20&ie=UTF8&iwloc=&output=embed"></iframe></div>
+    </div>
+
+    <div class="container">
+        <div class="left">Szent Mihályi út</div>
+        <div class="right"><iframe class="map" src="https://maps.google.com/maps?q=47.55050203496951, 19.138566656924706&t=&z=20&ie=UTF8&iwloc=&output=embed"></iframe></div>
+    </div>
+
+    <div class="container">
+        <div class="left">Dobozi utca</div>
+        <div class="right"><iframe class="map" src="https://maps.google.com/maps?q=47.436270819443564, 19.182025592856625&t=&z=20&ie=UTF8&iwloc=&output=embed"></iframe></div>
+    </div>
 </body>
 </html>
